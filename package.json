@@ -56,7 +56,7 @@
 	},
 	"dependencies": {
 		"@somehow-digital/unocss-preset": "^2.2.1",
-		"motion": "^14.14.0"
+		"motion": "^15.0.0"
 	},
 	"devDependencies": {
 		"@commitlint/cli": "^21.0.0",
