@@ -215,7 +215,7 @@ importers:
         version: 6.0.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(@typescript-eslint/typescript-estree@8.74.0(supports-color@11.0.0)(typescript@6.0.3))(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(@vue/compiler-sfc@3.5.47)(astro-eslint-parser@3.2.0(supports-color@11.0.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@11.0.0))(oxlint@1.96.0(vite-plus@1.9.0(@astrojs/compiler-rs@0.5.3)(@types/node@26.6.11)(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(@volar/typescript@2.4.33(typescript@6.0.3))(@vue/language-core@3.3.14)(esbuild@0.28.2)(jiti@2.7.0)(playwright@1.65.2)(typescript@6.0.3)(vue-tsc@3.4.1(typescript@6.0.3))(yaml@2.9.1)))(prettier@3.10.2)(supports-color@11.0.0)(typescript@6.0.3)(vitest@5.1.2)
       '@somehow-digital/semantic-release-config':
         specifier: ^2.0.0
-        version: 2.1.1(semantic-release@26.0.1(supports-color@11.0.0))
+        version: 2.1.1(semantic-release@26.0.2(supports-color@11.0.0))
       '@storybook/addon-docs':
         specifier: ^11.0.0
         version: 11.0.3(@types/react@19.3.3)(storybook@11.0.3(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))
@@ -263,7 +263,7 @@ importers:
         version: 2.12.0(vue@3.5.47(typescript@6.0.3))
       semantic-release:
         specifier: ^26.0.0
-        version: 26.0.1(supports-color@11.0.0)
+        version: 26.0.2(supports-color@11.0.0)
       storybook:
         specifier: ^11.0.0
         version: 11.0.3(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
@@ -5789,8 +5789,8 @@ packages:
     resolution: {integrity: sha512-3A6sD0WYP7+QrjbfNA2FN3FsOaGGFoekCVgTyypy53gPxhbkCIjtO6YWgdrfM+n/8sI8JeXZOIxsHjMTNxQ4nQ==}
     engines: {node: ^14.0.0 || >=16.0.0}
 
-  semantic-release@26.0.1:
-    resolution: {integrity: sha512-nVDjgiPeiYuHtq4sjiJJVnq9i7zyXMFNGFL8MU0GWQLE0EPq98fTogh5RzHPvqxltnezmQ8QfiYZ100DFXyPQw==}
+  semantic-release@26.0.2:
+    resolution: {integrity: sha512-bO+1TixcOQ9/iD1apIRYllvODLyJxAWibKdoSAj2lr5Y3FNvb221R5UQMcy2RrQXuoj+ETNn0/rsQqsU9t9DLw==}
     engines: {node: '>=26.13'}
     hasBin: true
 
@@ -8357,7 +8357,7 @@ snapshots:
 
   '@sec-ant/readable-stream@0.4.1': {}
 
-  '@semantic-release/commit-analyzer@14.0.0-beta.5(semantic-release@26.0.1(supports-color@11.0.0))(supports-color@11.0.0)':
+  '@semantic-release/commit-analyzer@14.0.0-beta.5(semantic-release@26.0.2(supports-color@11.0.0))(supports-color@11.0.0)':
     dependencies:
       conventional-changelog-angular: 9.4.0
       conventional-changelog-conventionalcommits: 10.4.1
@@ -8367,13 +8367,13 @@ snapshots:
       import-from-esm: 2.0.0(supports-color@11.0.0)
       lodash-es: 4.18.1
       micromatch: 4.0.8
-      semantic-release: 26.0.1(supports-color@11.0.0)
+      semantic-release: 26.0.2(supports-color@11.0.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@semantic-release/core@1.0.0(semantic-release@26.0.1(supports-color@11.0.0))(supports-color@11.0.0)':
+  '@semantic-release/core@1.0.0(semantic-release@26.0.2(supports-color@11.0.0))(supports-color@11.0.0)':
     dependencies:
-      '@semantic-release/commit-analyzer': 14.0.0-beta.5(semantic-release@26.0.1(supports-color@11.0.0))(supports-color@11.0.0)
+      '@semantic-release/commit-analyzer': 14.0.0-beta.5(semantic-release@26.0.2(supports-color@11.0.0))(supports-color@11.0.0)
       '@semantic-release/error': 4.0.0
       aggregate-error: 5.1.0
       cosmiconfig: 10.0.1
@@ -8400,7 +8400,7 @@ snapshots:
 
   '@semantic-release/error@4.0.0': {}
 
-  '@semantic-release/github@12.0.11(semantic-release@26.0.1(supports-color@11.0.0))(supports-color@11.0.0)':
+  '@semantic-release/github@12.0.11(semantic-release@26.0.2(supports-color@11.0.0))(supports-color@11.0.0)':
     dependencies:
       '@octokit/core': 7.0.8
       '@octokit/plugin-paginate-rest': 15.0.0(@octokit/core@7.0.8)
@@ -8416,7 +8416,7 @@ snapshots:
       lodash-es: 4.18.1
       mime: 4.1.2
       p-filter: 4.1.0
-      semantic-release: 26.0.1(supports-color@11.0.0)
+      semantic-release: 26.0.2(supports-color@11.0.0)
       tinyglobby: 0.2.17
       undici: 7.30.3
       url-join: 5.2.0
@@ -8424,7 +8424,7 @@ snapshots:
       - kerberos
       - supports-color
 
-  '@semantic-release/npm@14.0.0-beta.3(semantic-release@26.0.1(supports-color@11.0.0))':
+  '@semantic-release/npm@14.0.0-beta.3(semantic-release@26.0.2(supports-color@11.0.0))':
     dependencies:
       '@actions/core': 3.0.1
       '@semantic-release/error': 4.0.0
@@ -8439,11 +8439,11 @@ snapshots:
       rc: 1.2.8
       read-pkg: 10.1.0
       registry-auth-token: 5.1.1
-      semantic-release: 26.0.1(supports-color@11.0.0)
+      semantic-release: 26.0.2(supports-color@11.0.0)
       semver: 7.8.6
       tempy: 3.2.0
 
-  '@semantic-release/release-notes-generator@15.0.0-beta.4(semantic-release@26.0.1(supports-color@11.0.0))(supports-color@11.0.0)':
+  '@semantic-release/release-notes-generator@15.0.0-beta.4(semantic-release@26.0.2(supports-color@11.0.0))(supports-color@11.0.0)':
     dependencies:
       conventional-changelog-angular: 9.4.0
       conventional-changelog-conventionalcommits: 10.4.1
@@ -8454,7 +8454,7 @@ snapshots:
       import-from-esm: 2.0.0(supports-color@11.0.0)
       lodash-es: 4.18.1
       read-package-up: 11.0.0
-      semantic-release: 26.0.1(supports-color@11.0.0)
+      semantic-release: 26.0.2(supports-color@11.0.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -8529,10 +8529,10 @@ snapshots:
       - typescript-eslint
       - vitest
 
-  '@somehow-digital/semantic-release-config@2.1.1(semantic-release@26.0.1(supports-color@11.0.0))':
+  '@somehow-digital/semantic-release-config@2.1.1(semantic-release@26.0.2(supports-color@11.0.0))':
     dependencies:
       conventional-changelog-conventionalcommits: 10.4.1
-      semantic-release: 26.0.1(supports-color@11.0.0)
+      semantic-release: 26.0.2(supports-color@11.0.0)
 
   '@somehow-digital/styles@2.0.0': {}
 
@@ -12182,13 +12182,13 @@ snapshots:
       refa: 0.12.1
       regexp-ast-analysis: 0.7.1
 
-  semantic-release@26.0.1(supports-color@11.0.0):
+  semantic-release@26.0.2(supports-color@11.0.0):
     dependencies:
-      '@semantic-release/commit-analyzer': 14.0.0-beta.5(semantic-release@26.0.1(supports-color@11.0.0))(supports-color@11.0.0)
-      '@semantic-release/core': 1.0.0(semantic-release@26.0.1(supports-color@11.0.0))(supports-color@11.0.0)
-      '@semantic-release/github': 12.0.11(semantic-release@26.0.1(supports-color@11.0.0))(supports-color@11.0.0)
-      '@semantic-release/npm': 14.0.0-beta.3(semantic-release@26.0.1(supports-color@11.0.0))
-      '@semantic-release/release-notes-generator': 15.0.0-beta.4(semantic-release@26.0.1(supports-color@11.0.0))(supports-color@11.0.0)
+      '@semantic-release/commit-analyzer': 14.0.0-beta.5(semantic-release@26.0.2(supports-color@11.0.0))(supports-color@11.0.0)
+      '@semantic-release/core': 1.0.0(semantic-release@26.0.2(supports-color@11.0.0))(supports-color@11.0.0)
+      '@semantic-release/github': 12.0.11(semantic-release@26.0.2(supports-color@11.0.0))(supports-color@11.0.0)
+      '@semantic-release/npm': 14.0.0-beta.3(semantic-release@26.0.2(supports-color@11.0.0))
+      '@semantic-release/release-notes-generator': 15.0.0-beta.4(semantic-release@26.0.2(supports-color@11.0.0))(supports-color@11.0.0)
       debug: 4.4.3(supports-color@11.0.0)
       execa: 10.2.1
       find-versions: 6.0.0
